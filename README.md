@@ -42,7 +42,7 @@ jupyter notebook notebook.ipynb
 
 ## 6. Product Links
 - **GitHub Repository**: https://github.com/codekey163/acc102-financial-analysis.git
-- **Streamlit Application**: https://acc102-financial-analysis-4ji689zb36eykagkw6jxtk.streamlit.app
+- **Streamlit Application**: https://acc102-financial-analysis-gsugbacordsssvgmcd3rrr.streamlit.app
 
 
 
