@@ -1,12 +1,13 @@
 # Listed Company Financial Performance Analysis Tool
 
 ## 1. Problem and Users
-This tool helps investors, financial analysts, and business school students quickly access stock data, calculate key financial metrics, and support investment decision-making through visualisation.
+The tool helps investors quickly access stock data, calculate key financial indicators, and support investment decisions through visualization.
 
 ## 2. Data
 - **Data Source**: Yahoo Finance API
 - **Key Fields**: Closing price, trading volume, daily return, cumulative return, volatility, Sharpe ratio
 - **Example Stocks**: AAPL (Apple), MSFT (Microsoft), GOOGL (Alphabet)
+- **Data Retrieval Date**: Dynamically generated
 
 ## 3. Methodology
 Main Python steps:
@@ -62,7 +63,7 @@ jupyter notebook notebook.ipynb
 - Support exporting analysis reports in PDF format
 - Add real-time price alert functionality
 
-## Project Structure
+## 8. Project Structure
 ```
 /
 ├── app.py                  # Main Streamlit application file
@@ -73,7 +74,7 @@ jupyter notebook notebook.ipynb
 └── figures/               # Generated charts (produced by notebook)
 ```
 
-## Technology Stack
+## 9. Technology Stack
 - **Python 3.8+**
 - **Streamlit**: Web application framework
 - **yfinance**: Financial data retrieval
@@ -82,5 +83,3 @@ jupyter notebook notebook.ipynb
 - **plotly**: Interactive visualisation
 - **matplotlib**: Static chart generation
 
-## Academic Integrity Statement
-This project was completed independently by the author, with appropriate use of AI tools to assist in code development. All AI usage has been disclosed in detail in the reflective report.
